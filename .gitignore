@@ -3,4 +3,3 @@ node_modules/
 db/lotus.db
 db/lotus.db-wal
 db/lotus.db-shm
-backend/uploads/
